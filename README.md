@@ -74,7 +74,7 @@ Beyond software development, I have solid knowledge of hardware, networking, and
 </h4>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,go,nodejs,react,nextjs,angular,lua"/>
+  <img src="https://skillicons.dev/icons?i=python,go,nodejs,react,nextjs,angular,lua,vite"/>
 </p>
 
 <h4 align="left">
